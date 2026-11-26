@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drew Bosco — Portfolio</title>
+  <meta name="description" content="Portfolio of Drew Bosco — cloud, security, and DevOps projects." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">Drew Bosco</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="active">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="https://github.com/dbosco051394" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Hi, I'm Drew Bosco.</h1>
+        <p class="lead">
+          I build cloud, security, and DevOps tooling — from scanning container images for CVEs and secrets
+          to automating Kubernetes deployments across clouds.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="projects.html">View Projects</a>
+          <a class="btn btn-ghost" href="https://github.com/dbosco051394" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>About</h2>
+        <p>
+          This portfolio showcases projects I've built across security operations, infrastructure as code,
+          and cloud observability. Each project is designed to be practical, reusable, and cloud-agnostic
+          where possible. I'm currently seeking opportunities to bring this experience to a team that
+          values automation, security, and reliability.
+        </p>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <h2>Highlights</h2>
+        <ul class="highlights">
+          <li>Container image security scanning with multi-tool normalization (Trivy, Grype, Syft, Dive)</li>
+          <li>Terraform-driven, cloud-agnostic Kubernetes deployments</li>
+          <li>Reusable observability and alerting stack deployments (Datadog, Prometheus, Grafana, OpenTelemetry)</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Drew Bosco. Built with plain HTML/CSS/JS. Hosted on GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

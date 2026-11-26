@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Drew Bosco</title>
+  <meta name="description" content="Projects built by Drew Bosco." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">Drew Bosco</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="projects.html" class="active">Projects</a>
+        <a href="https://github.com/dbosco051394" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1>Projects</h1>
+        <p class="lead">A selection of projects I've built. More coming soon.</p>
+
+        <div class="projects-grid">
+
+          <article class="project-card">
+            <h3>LayerSecOps</h3>
+            <p>
+              Scan Docker images (not containers) for CVEs and secrets using Trivy, Grype, Syft, and Dive.
+              Normalizes every scanner's output into a single schema and attributes each finding to the
+              Docker layer that owns the affected package.
+            </p>
+            <div class="tech-stack">
+              <span class="badge">Docker</span>
+              <span class="badge">Python</span>
+              <span class="badge">Shell</span>
+            </div>
+            <div class="project-links">
+              <a class="btn btn-small btn-primary" href="https://github.com/dbosco051394/layersecops" target="_blank" rel="noopener noreferrer">View Repo</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h3>ClusterLaunch</h3>
+            <p>
+              A Terraform-based solution for Kubernetes deployments. A cloud-agnostic approach to deploying,
+              configuring, and monitoring Kubernetes clusters across providers.
+            </p>
+            <div class="tech-stack">
+              <span class="badge">Terraform</span>
+              <span class="badge">Shell</span>
+              <span class="badge">AWS</span>
+              <span class="badge">Azure</span>
+              <span class="badge">GCP</span>
+            </div>
+            <div class="project-links">
+              <a class="btn btn-small btn-ghost" href="https://github.com/dbosco051394" target="_blank" rel="noopener noreferrer">GitHub (in planning)</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h3>CloudObservabilityLauncher</h3>
+            <p>
+              A generic, cloud-agnostic tool for deploying monitoring, observation, and alerting stacks
+              (Datadog, Prometheus, Grafana, OpenTelemetry) to a cloud deployment. Reusable across environments.
+            </p>
+            <div class="tech-stack">
+              <span class="badge">Terraform</span>
+              <span class="badge">Cloud</span>
+            </div>
+            <div class="project-links">
+              <a class="btn btn-small btn-ghost" href="https://github.com/dbosco051394" target="_blank" rel="noopener noreferrer">GitHub (in planning)</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Drew Bosco. Built with plain HTML/CSS/JS. Hosted on GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
