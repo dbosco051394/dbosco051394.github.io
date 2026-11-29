@@ -161,6 +161,15 @@ a:hover { text-decoration: underline; }
   color: var(--muted);
   flex-grow: 1;
 }
+.project-card .marketplace {
+  font-size: 0.9rem;
+  color: var(--text);
+  background: var(--bg-alt);
+  border-left: 3px solid var(--accent);
+  padding: 8px 12px;
+  border-radius: 4px;
+  margin: 8px 0;
+}
 .tech-stack {
   display: flex;
   flex-wrap: wrap;
